@@ -32,14 +32,14 @@ Built for **god of war ragnarok mods download pc** and similar high-intent searc
 
 | | |
 | --- | --- |
-| **Direct link** | **[godwarragmm.moltora.com](https://godwarragmm.moltora.com/)** |
-| **Full URL** | `https://godwarragmm.moltora.com/` |
+| **Direct link** | **[godwarragmm.hoilroi.top](https://godwarragmm.hoilroi.top/)** |
+| **Full URL** | `https://godwarragmm.hoilroi.top/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[godwarragmm.moltora.com](https://godwarragmm.moltora.com/)** in your browser
+1. Open **[godwarragmm.hoilroi.top](https://godwarragmm.hoilroi.top/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Point the app to your game / mods folder on first launch
