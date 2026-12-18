@@ -32,17 +32,18 @@ Built for **god of war ragnarok mods download pc** and similar high-intent searc
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://godwarragmm.hoilroi.top/)** |
+| **Direct link** | **[Install](https://xkiaagvcmmp.paradaan.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://godwarragmm.hoilroi.top/)** in your browser
+1. Open **[Download](https://xkiaagvcmmp.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
+
 
 ## Quick start
 
